@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#311042"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg5)"/>
+  
+  <!-- Projector light cone -->
+  <polygon points="390,260 560,180 560,340" fill="url(#lens)" opacity="0.25"/>
+  
+  <!-- Projector Body -->
+  <rect x="150" y="200" width="260" height="150" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4"/>
+  
+  <!-- Lens Housing -->
+  <circle cx="360" cy="265" r="46" fill="#0f172a" stroke="#e2e8f0" stroke-width="4"/>
+  <circle cx="360" cy="265" r="34" fill="url(#lens)"/>
+  <circle cx="360" cy="265" r="20" fill="#0369a1"/>
+  <circle cx="370" cy="255" r="8" fill="#ffffff" opacity="0.6"/>
+
+  <!-- Air vents -->
+  <line x1="180" y1="240" x2="260" y2="240" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="180" y1="260" x2="260" y2="260" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="180" y1="280" x2="260" y2="280" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Feet -->
+  <rect x="180" y="350" width="30" height="12" rx="4" fill="#334155"/>
+  <rect x="350" y="350" width="30" height="12" rx="4" fill="#334155"/>
+
+  <text x="300" y="530" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="700">MINI VIDÉOPROJECTEUR HD</text>
+  <text x="300" y="560" text-anchor="middle" fill="#f43f5e" font-family="system-ui, sans-serif" font-size="16" font-weight="600">ABou Shop • Cinéma Maison 1080P</text>
+</svg>

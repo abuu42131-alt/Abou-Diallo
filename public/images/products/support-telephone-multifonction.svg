@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="supportBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="supportMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#supportBg)"/>
+  
+  <circle cx="300" cy="270" r="160" fill="rgba(6, 182, 212, 0.12)"/>
+  
+  <!-- Base Stand -->
+  <ellipse cx="300" cy="440" rx="120" ry="24" fill="#1e293b" stroke="#475569" stroke-width="4"/>
+  <ellipse cx="300" cy="435" rx="100" ry="18" fill="#0f172a"/>
+
+  <!-- Telescopic / Articulated Arm -->
+  <rect x="288" y="270" width="24" height="165" rx="8" fill="url(#supportMetal)"/>
+  <circle cx="300" cy="400" r="12" fill="#cbd5e1"/>
+  <circle cx="300" cy="285" r="14" fill="#cbd5e1" stroke="#06b6d4" stroke-width="2"/>
+
+  <!-- Rotating Joint & Cradle -->
+  <rect x="220" y="190" width="160" height="110" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="4" transform="rotate(-8 300 245)"/>
+  
+  <!-- Anti-slip Silicone Pads -->
+  <rect x="235" y="205" width="130" height="80" rx="10" fill="#0f172a" stroke="url(#accentCyan)" stroke-width="2" transform="rotate(-8 300 245)"/>
+
+  <!-- Lower Hook / Support Foot -->
+  <path d="M230,285 L255,285 L255,265" stroke="#94a3b8" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(-8 300 245)"/>
+  <path d="M345,285 L370,285 L370,265" stroke="#94a3b8" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(-8 300 245)"/>
+
+  <!-- Multi-position Angle Arrows -->
+  <path d="M190,220 C170,250 170,290 190,320" stroke="#06b6d4" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+  <polygon points="195,325 185,320 195,310" fill="#06b6d4"/>
+
+  <!-- Text Labels -->
+  <text x="300" y="525" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="800">SUPPORT TÉLÉPHONE MULTIFONCTION</text>
+  <text x="300" y="555" text-anchor="middle" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Accessoire Pratique & Multi-Positions • ABou Shop</text>
+</svg>

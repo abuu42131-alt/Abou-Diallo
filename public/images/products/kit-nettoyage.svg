@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cleanBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="50%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cleanPen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="cleanAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#cleanBg)"/>
+  
+  <circle cx="300" cy="270" r="160" fill="rgba(16, 185, 129, 0.12)"/>
+
+  <!-- Cleaning Pen / Multi-Tool Body -->
+  <g transform="translate(300, 260) rotate(-25) translate(-300, -260)">
+    <!-- Main Handle Body -->
+    <rect x="270" y="160" width="60" height="200" rx="16" fill="url(#cleanPen)" stroke="#94a3b8" stroke-width="3"/>
+    
+    <!-- Retractable Button & Slider -->
+    <rect x="290" y="220" width="20" height="45" rx="10" fill="#10b981"/>
+    <circle cx="300" cy="235" r="5" fill="#ffffff"/>
+
+    <!-- High Density Micro-Brush tip -->
+    <rect x="280" y="100" width="40" height="60" rx="8" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M285,100 L285,135 M295,100 L295,135 M305,100 L305,135 M315,100 L315,135" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Precision Metal Nib -->
+    <polygon points="300,60 293,100 307,100" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Soft Flock Sponge base (opposite end) -->
+    <rect x="282" y="360" width="36" height="50" rx="12" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+  </g>
+
+  <!-- Spray & Microfiber cloth accessory representation -->
+  <g transform="translate(190, 310)">
+    <rect x="0" y="0" width="40" height="90" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <rect x="10" y="-15" width="20" height="15" rx="3" fill="#94a3b8"/>
+    <text x="20" y="50" text-anchor="middle" fill="#10b981" font-size="9" font-weight="700">SPRAY</text>
+  </g>
+
+  <!-- Clean sparkles -->
+  <g transform="translate(390, 150)">
+    <path d="M10,0 L13,7 L20,10 L13,13 L10,20 L7,13 L0,10 L7,7 Z" fill="#6ee7b7"/>
+  </g>
+  <g transform="translate(180, 200)">
+    <path d="M10,0 L13,7 L20,10 L13,13 L10,20 L7,13 L0,10 L7,7 Z" fill="#6ee7b7"/>
+  </g>
+
+  <!-- Text Labels -->
+  <text x="300" y="525" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="800">KIT DE NETTOYAGE MULTIFONCTION</text>
+  <text x="300" y="555" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Pour Petits Appareils Électroniques • ABou Shop</text>
+</svg>

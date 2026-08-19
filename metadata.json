@@ -1,0 +1,6 @@
+{
+  "name": "ABou Shop",
+  "description": "Boutique e-commerce simple, rapide et facile à gérer pour ABou Shop avec commande directe sur WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

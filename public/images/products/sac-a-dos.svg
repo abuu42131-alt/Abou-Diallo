@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="50%" stop-color="#292524"/>
+      <stop offset="100%" stop-color="#0c0a09"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg4)"/>
+  
+  <!-- Backpack shape -->
+  <path d="M210,190 C210,130 390,130 390,190 L410,430 C410,460 380,480 300,480 C220,480 190,460 190,430 Z" fill="#3f3f46" stroke="#52525b" stroke-width="4"/>
+  
+  <!-- Front Pocket -->
+  <path d="M225,280 L375,280 L370,420 C370,440 340,450 300,450 C260,450 230,440 230,420 Z" fill="#27272a" stroke="#71717a" stroke-width="3"/>
+  
+  <!-- USB Port badge -->
+  <rect x="375" y="310" width="22" height="36" rx="6" fill="#09090b" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="382" y="322" width="8" height="12" rx="2" fill="#3b82f6"/>
+  
+  <!-- Handle -->
+  <path d="M270,140 Q300,100 330,140" stroke="#71717a" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <text x="300" y="530" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="700">SAC À DOS ANTIVOL USB</text>
+  <text x="300" y="560" text-anchor="middle" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="16" font-weight="600">ABou Shop • Étanche & Sécurisé</text>
+</svg>

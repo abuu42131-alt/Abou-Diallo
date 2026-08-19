@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="purpleBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1035"/>
+      <stop offset="50%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#0f0728"/>
+    </linearGradient>
+    <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7e22ce"/>
+      <stop offset="50%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="serumGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#purpleBg)"/>
+  
+  <!-- Aura / Glow -->
+  <circle cx="300" cy="280" r="170" fill="rgba(168, 85, 247, 0.18)"/>
+  <circle cx="300" cy="280" r="110" fill="rgba(192, 132, 252, 0.25)"/>
+
+  <!-- Pump Head -->
+  <path d="M275,130 L325,130 L320,165 L280,165 Z" fill="url(#capGrad)"/>
+  <rect x="290" y="105" width="20" height="30" rx="3" fill="#ffffff"/>
+  <path d="M290,105 L245,115 L245,125 L290,118 Z" fill="#ffffff"/>
+
+  <!-- Bottle Neck & Collar -->
+  <rect x="260" y="165" width="80" height="25" rx="6" fill="#4c1d95" stroke="#a855f7" stroke-width="2"/>
+
+  <!-- Main Bottle Body -->
+  <rect x="225" y="190" width="150" height="270" rx="28" fill="url(#bottleGrad)" stroke="#c084fc" stroke-width="4"/>
+  
+  <!-- Glass Reflection & Highlight -->
+  <path d="M240,205 L255,205 L255,445 L240,445 Z" fill="rgba(255, 255, 255, 0.3)" rx="4"/>
+
+  <!-- Label Content -->
+  <rect x="245" y="270" width="110" height="115" rx="12" fill="rgba(15, 7, 40, 0.65)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <text x="300" y="305" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1.5">PURPLE</text>
+  <text x="300" y="325" text-anchor="middle" fill="#c084fc" font-family="system-ui, sans-serif" font-size="10" font-weight="700">TOOTHPASTE</text>
+  <line x1="265" y1="335" x2="335" y2="335" stroke="#9333ea" stroke-width="1.5"/>
+  <text x="300" y="355" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="9" font-weight="500">COLOR CORRECTING</text>
+  <text x="300" y="370" text-anchor="middle" fill="#a855f7" font-family="system-ui, sans-serif" font-size="8" font-weight="600">SERUM • 30ml</text>
+
+  <!-- Sparkles -->
+  <g transform="translate(180, 220)">
+    <path d="M10,0 L13,7 L20,10 L13,13 L10,20 L7,13 L0,10 L7,7 Z" fill="#e9d5ff"/>
+  </g>
+  <g transform="translate(400, 260)">
+    <path d="M10,0 L13,7 L20,10 L13,13 L10,20 L7,13 L0,10 L7,7 Z" fill="#e9d5ff"/>
+  </g>
+  <g transform="translate(380, 160) scale(0.7)">
+    <path d="M10,0 L13,7 L20,10 L13,13 L10,20 L7,13 L0,10 L7,7 Z" fill="#c084fc"/>
+  </g>
+
+  <!-- Bottom Text Labels -->
+  <text x="300" y="525" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="800">PURPLE TOOTHPASTE</text>
+  <text x="300" y="555" text-anchor="middle" fill="#c084fc" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Dentifrice Violet Soin Quotidien • ABou Shop</text>
+</svg>
